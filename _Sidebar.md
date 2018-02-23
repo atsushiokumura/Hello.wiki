@@ -1,1 +1,1 @@
-Sidebarって何？
+Sidebarはどう表示？
